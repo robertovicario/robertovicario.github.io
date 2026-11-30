@@ -172,7 +172,7 @@
             "cta": {
                 "label": "Resume",
                 "icon": "bi-arrow-down-circle",
-                "url": "https://raw.githubusercontent.com/robertovicario/robertovicario/main/docs/resume/Roberto-Vicario-CV.pdf"
+                "url": "https://raw.githubusercontent.com/robertovicario/Roberto-Vicario-CV/main/dist/mle.pdf"
             }
         },
         "projects": {
@@ -181,8 +181,7 @@
             "content": [
                 {
                     "name": "LarioNow",
-                    "code": "https://github.com/robertovicario/LarioNow",
-                    "preview": "https://larionow-app-289545143980.europe-west8.run.app"
+                    "code": "https://github.com/robertovicario/LarioNow"
                 },
                 {
                     "name": "2UML",

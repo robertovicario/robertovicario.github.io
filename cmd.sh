@@ -43,9 +43,8 @@ setup() {
 
     # Operations
     printer -setup "Setting up the app..."
-    cd app || exit 1
-    npm install
-    npm run start
+    cd "$(dirname "${BASH_SOURCE[0]}")/app" || exit 1
+    npm ci --legacy-peer-deps && npm run start
     STATUS=$?
     cd - >/dev/null || exit 1
 
