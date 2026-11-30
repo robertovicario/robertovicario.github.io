@@ -11,7 +11,7 @@
     "dependencies": {
         "astro": "^7.3.2",
         "@astrojs/check": "^0.9.12",
-        "astro": "^7.3.3",
+        "astro": "^7.4.7",
         "@astrojs/check": "^0.9.5",
         "@astrojs/react": "^7.1.8",
         "@astrojs/tailwind": "^6.0.2",
@@ -20,7 +20,7 @@
         "@types/react": "^19.2.2",
         "@types/react-dom": "^19.3.0",
         "react": "^19.3.1",
-        "react-dom": "^19.2.0",
+        "react-dom": "^19.3.1",
         "@types/react": "^19.3.0",
         "@types/react-dom": "^19.2.7",
         "sharp": "^0.35.5",
